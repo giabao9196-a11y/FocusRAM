@@ -6,19 +6,15 @@
   xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
   IgnorableNamespaces="uap rescap desktop">
 
-  <!--
-    REPLACE Name and Publisher with the exact values from Microsoft Partner Center
-    (App management -> Product identity) before uploading to Microsoft Store.
-  -->
   <Identity
-    Name="FocusRAMStudio.FocusRAM"
-    Publisher="CN=REPLACE-WITH-PARTNER-CENTER-PUBLISHER-ID"
+    Name="giabaonguyen.FocusRAM"
+    Publisher="CN=7ABB0CBD-E422-4D15-877D-95644C0E9E8A"
     Version="1.0.0.0"
     ProcessorArchitecture="x64" />
 
   <Properties>
-    <DisplayName>FocusRAM — Smart Game &amp; Work RAM Guard</DisplayName>
-    <PublisherDisplayName>FocusRAM Studio</PublisherDisplayName>
+    <DisplayName>FocusRAM</DisplayName>
+    <PublisherDisplayName>giabaonguyen</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
 

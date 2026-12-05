@@ -37,6 +37,11 @@ $MakeAppx = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\make
     Sort-Object FullName -Descending | Select-Object -First 1
 
 if (-not $MakeAppx) {
+    $MakeAppx = Get-ChildItem "$env:LOCALAPPDATA\electron-builder\Cache\winCodeSign*\*\windows-10\x64\makeappx.exe" -ErrorAction SilentlyContinue |
+        Sort-Object FullName -Descending | Select-Object -First 1
+}
+
+if (-not $MakeAppx) {
     Write-Warning "MakeAppx.exe not found! Install Windows 10/11 SDK to build the final .msix file."
     Write-Host "Staged folder is ready at: $StageDir" -ForegroundColor Yellow
     exit 0
